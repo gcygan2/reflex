@@ -8,12 +8,10 @@
 1. Otwórz Arduino IDE.
 1. Wejdź w Plik → Preferencje.
 1. W polu „Dodatkowe adresy URL menedżera płytek” dodaj:
-
-'''
+```
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
-'''
-
-4. Kliknij OK.
+```
+1. Kliknij OK.
 
 ## Dodanie płytek ESP32
 1. Wejdź w Narzędzia → Płytka → Menedżer płytek.
