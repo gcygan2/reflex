@@ -3,13 +3,16 @@
   Copyright (c) 2024, Grzegorz Cygan
   All rights reserved.
 */
-#include <WiFi.h>
-#include <WebServer.h>
+
+//#include <WiFi.h>
+//#include <WebServer.h>
 #include "tm1637.h"
 #define GRZYBEK 15
 #define LED 2
 volatile uint32_t start_ts, cur_ts;
 volatile uint8_t stop;
+
+/*
 const char* ssid = "TP-Link_3541";
 const char* password = "Mechatronik31wxD";
 WebServer server(80);
@@ -17,8 +20,7 @@ void handleRoot() {
   String html= "<!DOCTYPE html>\n<html><head><meta http-equiv=\"refresh\" content=\"1\"></head><body><h1>" + String(cur_ts - start_ts) + "</h1></body></html>";
   server.send(200, "text/html", html);
 }
-
-
+*/
 
 void handleInterrupt ()
 {
@@ -34,6 +36,7 @@ void setup() {
   attachInterrupt(digitalPinToInterrupt(GRZYBEK), handleInterrupt, FALLING);
 
   Serial.begin(115200);
+  /*
   WiFi.begin(ssid, password);
   while (WiFi.status() != WL_CONNECTED) {
     delay(1000);
@@ -45,6 +48,7 @@ void setup() {
   server.on("/", handleRoot);
   server.begin();
   Serial.println("Serwer uruchomiony");
+  */
 }
 
 void pokaz (uint32_t k2)
@@ -58,13 +62,13 @@ void pokaz (uint32_t k2)
 
 void loop() {
   if (digitalRead(GRZYBEK) && stop){
-    delay(1000 + (start_ts % 2000UL));
+    delay(2000UL + (start_ts % 3000UL));
     digitalWrite (LED, HIGH);
     start_ts = millis();
     stop = 0;
   }
   if (!stop) cur_ts = millis();
   pokaz (cur_ts - start_ts);
-  //delay(10); // this speeds up the simulation
-  server.handleClient();
+  delay(50);
+  //server.handleClient();
 }
