@@ -2,14 +2,18 @@
 
 ![schemat](https://github.com/gcygan2/reflex/blob/main/schemat.png)  
 
+![esp32](https://github.com/gcygan2/reflex/blob/main/esp32.png)
+
 ## Instalacja obsługi ESP32 w Arduino IDE
 1. Otwórz Arduino IDE.
 1. Wejdź w Plik → Preferencje.
-1. W polu „Dodatkowe adresy URL menedżera płytek” dodaj: Kod
+1. W polu „Dodatkowe adresy URL menedżera płytek” dodaj:
+
 '''
 https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
 '''
-Kliknij OK.
+
+4. Kliknij OK.
 
 ## Dodanie płytek ESP32
 1. Wejdź w Narzędzia → Płytka → Menedżer płytek.
@@ -17,6 +21,7 @@ Kliknij OK.
 1. Wybór odpowiedniej płytki
 1. Po instalacji wejdź w Narzędzia → Płytka → ESP32 Arduino.
 1. Wybierz DOIT ESP32 DEVKIT V1 – to jest właściwa opcja dla Twojej płytki ESP32 Devkit V1.
+
 ## Konfiguracja portu i upload
 1. Podłącz płytkę przez USB.
 1. Wybierz odpowiedni port w Narzędzia → Port.
@@ -24,4 +29,4 @@ Kliknij OK.
 1. Jeśli pojawią się problemy z wgrywaniem, czasem trzeba nacisnąć przycisk BOOT podczas rozpoczynania uploadu, a następnie puścić go, gdy IDE zacznie przesyłać kod.
 
 [esp32](https://botland.com.pl/moduly-wifi-i-bt-esp32/8893-esp32-wifi-bt-42-platforma-z-modulem-esp-wroom-32-zgodny-z-esp32-devkit-5904422337438.html)
-![esp32](https://github.com/gcygan2/reflex/blob/main/esp32.png)  
+  
