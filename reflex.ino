@@ -53,8 +53,8 @@ void setup() {
 
 void pokaz (uint32_t k2)
 {
-  uint8_t n;
-  for (n = 0; n < 6; ++n) {
+  int8_t n;
+  for (n = 3; n >= 0; n--) {
     TM1637_display_digit(n, k2 % 10UL);
     k2 /= 10UL;
   }

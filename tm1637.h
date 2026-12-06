@@ -4,8 +4,8 @@
 #include <stdint.h>
 
 // Main Settings
-#define	DIO	23
-#define	CLK	22
+#define	DIO	22
+#define	CLK	23
 #define	TM1637_BRIGHTNESS_MAX		7
 #define	TM1637_POSITION_MAX		6
 
